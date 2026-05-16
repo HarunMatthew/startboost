@@ -1,9 +1,9 @@
 # Anon - An eCommerce Website
 
-![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/anon-ecommerce-website)
-![GitHub stars](https://img.shields.io/github/stars/codewithsadee/anon-ecommerce-website?style=social)
-![GitHub forks](https://img.shields.io/github/forks/codewithsadee/anon-ecommerce-website?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
+![GitHub repo size](https://img.shields.io/github/repo-size/HarunMatthew/anon-ecommerce-website)
+![GitHub stars](https://img.shields.io/github/stars/HarunMatthew/anon-ecommerce-website?style=social)
+![GitHub forks](https://img.shields.io/github/forks/HarunMatthew/anon-ecommerce-website?style=social)
+[![Twitter Follow](https://img.shields.io/twitter/follow/HarunMatthew_?style=social)](https://twitter.com/intent/follow?screen_name=HarunMatthew_)
 [![YouTube Video Views](https://img.shields.io/youtube/views/3l8Lob4ysI0?style=social)](https://youtu.be/3l8Lob4ysI0)
 
 Anon is a fully responsive ecommerce website, maximum compatiblities in all mobile devices, built using HTML, CSS, and JavaScript.
@@ -26,18 +26,18 @@ To install **Anon**, follow these steps:
 Linux and macOS:
 
 ```bash
-sudo git clone https://github.com/codewithsadee/anon-ecommerce-website.git
+sudo git clone https://github.com/HarunMatthew/anon-ecommerce-website.git
 ```
 
 Windows:
 
 ```bash
-git clone https://github.com/codewithsadee/anon-ecommerce-website.git
+git clone https://github.com/HarunMatthew/anon-ecommerce-website.git
 ```
 
 ## Contact
 
-If you want to contact me you can reach me at [Twitter](https://www.twitter.com/codewithsadee).
+If you want to contact me you can reach me at [Twitter](https://www.twitter.com/HarunMatthew).
 
 ## License
 
